@@ -1,1 +1,1 @@
-👋 Hi, I’m James Park! I am currently a junior at the University of Wisconsin-Madison studying computer engineering and computer science. My passion lies in embedded software and I am always eager to learn more about that realm. If you ever have any collaborative projects I would love to join in on them and help make an idea come to reality. If you need to reach me my email is: jhpark28@wisc.edu.
+If you need to reach me, my email is: jamespark3124@outlook.com
